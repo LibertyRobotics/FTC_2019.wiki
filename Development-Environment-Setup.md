@@ -18,4 +18,5 @@ Then click "Github" from the submenu...
 ![Github Version Control](https://i.imgur.com/qHR1Bo2.png)
 
 Input your login details into their respective text fields and press "Test"... The following window should then appear
+
 ![Connection Successful](https://i.imgur.com/dbtbIrP.png)
