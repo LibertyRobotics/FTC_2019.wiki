@@ -22,6 +22,8 @@ Input your login details into their respective text fields and press "Test" A sm
 # Step 3 - Setting Up Git
 The Git setup can be found [here](https://github.com/LibertyRobotics/FTC_2019/wiki/Git-Setup), this will walk you through configuring Git inside Android Studio.
 
+!!! Important !!! Whenever you open the project to get work done Select "VCS" > "Update Project" to get the most recent version !!! Important !!!
+
 # Step 4 - Checking out the project from GitHub
 After installing and configuring Git we need to check out our repository from GitHub, This can be done by clicking 
 "Check out project from Version Control" And The Selecting "Git" as shown below...
@@ -40,7 +42,7 @@ At this point uncheck main and main1 and the proceed
 ![Unchecked](https://i.imgur.com/WUP9Dyv.png)
 
 On the next screen when asked JDK you would like to use select JDK from the list as it should come pre-installed with Android Studio.
+![JDK Selection](https://i.imgur.com/KrFKpeG.png)
 
 And finally, press Finish a small window will appear asking if you would like to update Gradle choose "Don't Remind me again for this project" And then you are ready to write code for the robot
-
-!!!Important!!! Whenever you open the project to get work done Select "VCS" > "Update Project" to get the most recent version !!!Important!!!
+![Don't Remind Me Again](https://i.imgur.com/ScZU3ge.png)
