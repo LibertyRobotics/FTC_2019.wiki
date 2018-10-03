@@ -44,5 +44,7 @@ At this point uncheck main and main1 and the proceed
 On the next screen when asked JDK you would like to use select JDK from the list as it should come pre-installed with Android Studio.
 ![JDK Selection](https://i.imgur.com/KrFKpeG.png)
 
-And finally, press Finish a small window will appear asking if you would like to update Gradle choose "Don't Remind me again for this project" And then you are ready to write code for the robot
+And finally, press Finish a small window will appear asking if you would like to update Gradle choose "Don't Remind me again for this project" 
 ![Don't Remind Me Again](https://i.imgur.com/ScZU3ge.png)
+
+You are now finally ready to write code for the robot!!
