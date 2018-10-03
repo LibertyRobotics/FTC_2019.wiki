@@ -17,6 +17,4 @@ Then double click "Version Control" on the side panel...
 Then click "Github" from the submenu...
 ![Github Version Control](https://i.imgur.com/qHR1Bo2.png)
 
-Input your login details into their respective text fields and press "Test"... The following window should then appear
-
-![Connection Successful](https://i.imgur.com/dbtbIrP.png)
+Input your login details into their respective text fields and press "Test" A small window should then show up saying "Connection Succsessful"
