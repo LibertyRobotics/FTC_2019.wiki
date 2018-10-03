@@ -3,7 +3,7 @@
 # Step 1 - Install Android Studio
 To beginning writing code for the robot we need to download Android Studio, Android Studio can be found at this [link](https://developer.android.com/studio/) and the download is straightforward enough that I won't cover it here, If you have issues PM me on Discord.
 
-# Step 2 - Setting Up Git
+# Step 2 - Setting Up GitHub
 ![Android Studio Startup Screen](https://i.imgur.com/rjnOVR8.png)
 
 Upon initially installing android studio and running it for the first time you will be greeted with the screen shown in the image above.
@@ -17,4 +17,9 @@ Then double click "Version Control" on the side panel...
 Then click "Github" from the submenu...
 ![Github Version Control](https://i.imgur.com/qHR1Bo2.png)
 
-Input your login details into their respective text fields and press "Test" A small window should then show up saying "Connection Succsessful"
+Input your login details into their respective text fields and press "Test" A small window should then show up saying "Connection Successful"
+
+# Step 3 - Setting Up Git
+The Git setup can be found here
+
+# Step 4 - Checking out the project from GitHub
