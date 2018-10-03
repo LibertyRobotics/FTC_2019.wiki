@@ -1,4 +1,4 @@
-## Wiki on how to install and configure git with Android Studio
+## Wiki on how to install and configure Git with Android Studio
 
 # Step 1 - Installing Git
 Git can be downloaded [here](https://git-scm.com/downloads) the setup is simple so once again I am going to skip it here
