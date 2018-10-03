@@ -14,4 +14,4 @@ If you installed Git in the default directory it will autodetect it, however, if
 
 ![Version](https://i.imgur.com/MwTUj1J.png)
 
-At this point you may return to the Development Environment Wiki
+At this point, you may return to the [Development Environment Wiki](https://github.com/LibertyRobotics/FTC_2019/wiki/Development-Environment-Setup)
