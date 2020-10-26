@@ -35,6 +35,8 @@ Next, we need to acquire the link to clone the repository this can be done by go
 Then return to Android Studio and paste it into the URL box... once again shown below.
 ![Cloning Process](https://i.imgur.com/yaPoLNS.png)
 
+# If the next section doesn't show (likely won't) ignore it and you should be done
+
 Click all the positive options(EG. "Yes", "Ok", "Next" etc.) Until the following screen appears...
 ![main and main1](https://i.imgur.com/80g2adT.png)
 
