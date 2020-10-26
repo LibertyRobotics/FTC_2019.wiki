@@ -5,7 +5,7 @@
 At the time of writing (26/10/2020) the most recent Java JDK is version 15, You will need to download it [here](https://www.oracle.com/java/technologies/javase-jdk15-downloads.html). Simply pick the correct version for your system and you should be good to go through the installer normally.
 
 # Step 1 - Install Android Studio
-To beginning writing code for the robot we need to download Android Studio, Android Studio can be found at this [link](https://developer.android.com/studio/) and the download is straightforward enough that I won't cover it here, If you have issues PM me on Discord.
+To beginning writing code for the robot we need to download Android Studio, Android Studio can be found at this [link](https://developer.android.com/studio/) and the download is straightforward enough that I won't cover it here, If you have issues @ me on Discord.
 
 # Step 2 - Setting Up GitHub
 ![Android Studio Startup Screen](https://i.imgur.com/rjnOVR8.png)
