@@ -3,7 +3,7 @@
 # Step 1 - Installing Git
 Git can be downloaded [here](https://git-scm.com/downloads) the setup is simple so once again I am going to skip it here
 
-The process itself is relatively simple...However, Git can be "finicky" at times so if you ever run into issues message me on discord
+The process itself is relatively simple
 
 # Step 2 - Setting up Git in android studio
 Next whilst still on the "Version Control" page select "Git" instead of GitHub as shown below...
